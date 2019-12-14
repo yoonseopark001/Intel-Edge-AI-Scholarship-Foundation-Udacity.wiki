@@ -1,6 +1,6 @@
 Welcome to the Intel-Edge-AI-Scholarship-Foundation-Udacity wiki!
 
-## 01
+## 01 Introduction to AI at the Edge
  1. Instructor Intro
  2. What is AI at the Edge?
  3. Why is AI at the Edge Important?
