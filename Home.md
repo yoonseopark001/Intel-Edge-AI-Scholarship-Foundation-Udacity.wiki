@@ -15,7 +15,7 @@ Welcome to the Intel-Edge-AI-Scholarship-Foundation-Udacity wiki!
 # 2 Leveraging Pre-Trained Models
  1. Introduction
  2. The OpenVINO™ Toolkit
- 3. Pre-Trained Models in OpenVINO™
+ 3. Pre-Trained Models in OpenVINO™ `Day 2`
  4. Types of Computer Vision Models
  5. Case Studies in Computer Vision
  6. Available Pre-Trained Models in OpenVINO™
