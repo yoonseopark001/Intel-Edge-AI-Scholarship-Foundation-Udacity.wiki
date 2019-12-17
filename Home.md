@@ -18,7 +18,7 @@ Welcome to the Intel-Edge-AI-Scholarship-Foundation-Udacity wiki!
  3. Pre-Trained Models in OpenVINO™ `Day 2`
  4. Types of Computer Vision Models
  5. Case Studies in Computer Vision
- 6. Available Pre-Trained Models in OpenVINO™
+ 6. Available Pre-Trained Models in OpenVINO™ `Day 3`
  7. Exercise: Loading Pre-Trained Models
  8. Solution: Loading Pre-Trained Models
  9. Optimizations on the Pre-Trained Models
