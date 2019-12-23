@@ -22,7 +22,7 @@ Welcome to the Intel-Edge-AI-Scholarship-Foundation-Udacity wiki!
  7. Exercise: Loading Pre-Trained Models
  8. Solution: Loading Pre-Trained Models
  9. Optimizations on the Pre-Trained Models
- 10. Choosing the Right Model for Your App
+ 10. Choosing the Right Model for Your App `Day 7`
  11. Pre-processing Inputs
  12. Exercise: Pre-processing Inputs
  13. Solution: Pre-processing Inputs
